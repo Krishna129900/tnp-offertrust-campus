@@ -1,7 +1,8 @@
 # 🛡️ TNP OfferTrust on Campus
 
 > **Transparent & Verified Campus Recruitment Portal • TPO Placement Command Center • Interactive 3D Holographic UI • Tri-Mode AI Helpdesk (Gemma 4 via OpenRouter)**  
-> Built for **PromptWars 2026 (OfferTrust Track)**
+> Built for **PromptWars 2026 (OfferTrust Track)**  
+> **Live Production App:** https://tnp-offertrust-campus.vercel.app/
 
 ---
 
@@ -101,6 +102,20 @@ flowchart LR
    npm run dev
    ```
    Open [http://localhost:3000](http://localhost:3000).
+
+---
+
+## 🧪 Automated Testing & CI
+
+Full details are documented in [TESTING.md](./TESTING.md):
+
+```bash
+npm run lint          # ESLint check
+npm run typecheck     # TypeScript check
+npm test              # Vitest unit & API integration tests (13 tests)
+npm run test:e2e      # Playwright E2E tests against local production build
+npm run test:e2e:prod # Playwright E2E tests against https://tnp-offertrust-campus.vercel.app/
+```
 
 ---
 
